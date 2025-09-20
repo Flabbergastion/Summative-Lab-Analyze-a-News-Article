@@ -1,0 +1,17 @@
+# News Article Text Analyzer - Requirements
+
+# This project uses only Python standard library modules.
+# No external dependencies are required.
+
+# Standard library modules used:
+# - re (regular expressions)
+# - collections (Counter class)
+# - typing (type hints)
+
+# Python version requirement:
+# Python 3.6+ (for type hints support)
+
+# Optional development dependencies for testing and enhancement:
+# pytest>=6.0.0
+# black>=21.0.0
+# flake8>=3.8.0
